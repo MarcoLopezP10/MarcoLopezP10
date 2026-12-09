@@ -1,132 +1,72 @@
 <div align="center">
 
-<!-- HEADER -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=Hey%2C+I'm+Marco+Lopez+%F0%9F%91%8B;Computer+Engineer+%C3%97+Data+Science" alt="Typing SVG" />
+# Marco López Prieto
 
-**Building technology that solves real-world problems**
+**Computer Engineer focused on AI engineering · MSc Business Analytics & Data Science (IE University)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-lopez-prieto-320810384/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MarcoLopezP10)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marco.lopez@student.ie.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/marco-lopez-prieto-320810384/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:marco.lopez@student.ie.edu)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/MarcoLopezP10)
 
 </div>
 
----
+## About
 
-## 🧑‍💻 About Me
+Looking for AI Engineer roles from September 2027. Building LLM applications with tool calling, tests and CI; next up: RAG and agents. Based in Madrid.
 
-I'm a **Computer Engineering graduate** from CUNEF University and a current **Master's student in Business Analytics & Data Science** at IE Business School, based in **Madrid, Spain** 🇪🇸.
+- **Education:** B.Sc. Computer Engineering, CUNEF University (graduated June 2026; Honors in Parallel Programming, top 10%) · MSc Business Analytics & Data Science, IE University (2026–2027)
+- **Languages:** Spanish (native) · English (C2 Cambridge) · French (DELF B1)
+- **Basketball team captain** for 5+ years
 
-I'm passionate about using technology to tackle complex problems — from building an accessible medical app for elderly patients to benchmarking parallelism strategies in optimization algorithms. I'm now exploring how data science and engineering intersect to create real impact.
+## Featured projects
 
-- 🎓 **B.Sc. Computer Engineering** — CUNEF University *(Honors in Parallel Programming, top 10%)*
-- 📚 **M.S. Business Analytics & Data Science** — IE Business School *(2025–2027)*
-- 🏀 Basketball team captain for **5+ years** — leadership, discipline, teamwork
-- 🌍 Trilingual: Spanish 🇪🇸 · English 🇬🇧 *(C2 Cambridge)* · French 🇫🇷 *(DELF B1)*
+### [Applied AI Engineering](https://github.com/MarcoLopezP10/applied-ai-engineering)
 
----
+A public, week-by-week build log toward AI Engineer. Each week ships tested code through a pull request checked by CI.
 
-## 🔭 Right Now
+<a href="https://github.com/MarcoLopezP10/applied-ai-engineering">
+  <img src="https://raw.githubusercontent.com/MarcoLopezP10/applied-ai-engineering/main/docs/demo.gif" alt="CLI AI Assistant: a normal question, a summary of README.md through the read_file tool, and a blocked attempt to read ../../.env" width="640">
+</a>
 
-- 📖 Diving deep into **Data Science, Machine Learning & Business Analytics** at IE
-- 🔍 Exploring how technology can solve complex, real-world problems across industries
-- 🚀 Looking to break into the tech industry — open to opportunities in **Data Science, Software Engineering & Tech**
-- 🧠 Curious about everything at the intersection of **engineering + data + impact**
+- **CLI AI Assistant:** tool calling with a sandboxed file reader, streaming, persistent history and model fallback. Python, Gemini (via OpenAI-compatible API), Typer, pytest, GitHub Actions.
+- **Found against the real Gemini API:** a `thought_signature` that must be sent back with every tool call (otherwise 400), `index=None` merging parallel tool calls in streaming, a date the model misread, and streams that end early. Each one is fixed and has a regression test.
+- **Planned:** a RAG app over PDFs (DocuChat), a model in production with MLflow, and a support agent.
 
----
+### [Swarm Engine](https://github.com/MarcoLopezP10/swarm-engine)
 
-## 🛠️ Tech Stack
+*Parallel Programming · Python · Honors (Matrícula de Honor)*
 
-**Languages**
+A Particle Swarm Optimization framework built from scratch and compared against `pyswarm` as a baseline. It implements and benchmarks 4 parallelism strategies (sequential, threading, multiprocessing, asyncio) behind 3 abstract interfaces, so strategies can be swapped transparently. Benchmarked on Sphere, Ackley, Rosenbrock and Rastrigin, plus a real-world economic dispatch (EDL) case.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### [Aviso Vital](https://github.com/MarcoLopezP10/aviso-vital)
 
-**Frameworks & Tools**
+*Final degree project · Dart/Flutter · Supabase · Vercel* · **[Live demo](https://aviso-vital.vercel.app)**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+A medication reminder web app for elderly patients: medications, appointments, contacts and a remote monitoring dashboard for family and caregivers. Accessibility-first UI (large touch targets, scalable text, high contrast), usability-tested with 5+ participants.
 
-**Cloud & Platforms**
+**Other projects:** [SportMeet](https://github.com/MarcoLopezP10/SportMeet) (sports event booking, Node.js and Docker) · [FitAI](https://github.com/MarcoLopezP10/FitAI) (fitness tracker, Python, Streamlit and Supabase)
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![IBM Cloud](https://img.shields.io/badge/IBM_Cloud-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
+## Tech stack
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?logo=googlegemini&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-412991)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-## 📜 Certifications
+## Certifications
 
 | Certificate | Issuer |
 |---|---|
-| ☁️ AWS Academy Graduate — Cloud Foundations | Amazon Web Services |
-| ☁️ Cloud Computing Fundamentals | IBM |
-| 🧠 Enterprise Design Thinking Practitioner | IBM |
-| 🤖 Getting Started with Generative AI | IBM |
-
----
-
-## 📌 Featured Projects
-
-### 🏥 [Aviso Vital — Accessible Medical Reminder App](https://github.com/MarcoLopezP10/aviso-vital)
-> *Final Degree Project · Dart/Flutter · Supabase · Vercel*
-
-A full-stack **medical reminder web app** designed for elderly patients struggling with medication adherence. Features 4 integrated modules (medications, appointments, contacts, monitoring), accessibility-first UI (large fonts, high contrast, voice alerts), and a real-time **remote monitoring dashboard** for family members and caregivers. Usability-tested with 5+ participants.
-
-🔗 **[Live Demo → aviso-vital.vercel.app](https://aviso-vital.vercel.app)**
-
----
-
-### ⚡ [Swarm Engine — PSO Parallel Optimization Framework](https://github.com/MarcoLopezP10/swarm-engine)
-> *Parallel Programming · Python · Honors (Matrícula de Honor)*
-
-A modular **Particle Swarm Optimization** framework built from scratch — no external PSO libraries. Implements and benchmarks **4 parallelism strategies** (sequential, threading, multiprocessing, asyncio) across 1,200+ lines of documented code with 3 abstract interfaces for transparent strategy-swapping. Benchmarked on Sphere, Ackley, Rosenbrock & Rastrigin functions, plus a real-world EDL use case.
-
----
-
-### 🏟️ [SportSpot — Sports Event Booking Platform](https://github.com/MarcoLopezP10/SportSpot)
-> *University Project · HTML · CSS · JavaScript*
-
-A front-end web application for **booking and signing up for sports events**, built with vanilla HTML, CSS and JavaScript.
-
----
-
-### 🏋️ [FitAI — AI Fitness Tracker](https://github.com/MarcoLopezP10/FitAI)
-> *Personal Project · JavaScript*
-
-A personal fitness tracking app built as an experiment to explore the **full power of AI-assisted development**.
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=MarcoLopezP10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MarcoLopezP10&theme=tokyonight&hide_border=true" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoLopezP10&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-
-</div>
-
----
-
-<div align="center">
-
-### 📫 Let's Connect
-
-I'm always open to interesting conversations, collaborations, and opportunities.
-
-[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-lopez-prieto-320810384/)
-[![Email](https://img.shields.io/badge/Send_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marco.lopez@student.ie.edu)
-
-</div>
+| Getting Started with Generative AI | IBM |
+| AWS Academy Graduate: Cloud Foundations | Amazon Web Services |
+| Cloud Computing Fundamentals | IBM |
+| Enterprise Design Thinking Practitioner | IBM |
