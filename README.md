@@ -1,46 +1,72 @@
+<div align="center">
+
 # Marco López Prieto
 
-I build LLM applications with tool calling, test them offline in CI and document what breaks against the live API.
+**Computer Engineer focused on AI engineering · MSc Business Analytics & Data Science (IE University)**
 
-[LinkedIn](https://www.linkedin.com/in/marco-lopez-prieto-320810384/) · [Email](mailto:marco.lopezprieto@yahoo.com) · Madrid · Open to AI Engineer roles from September 2027, after my MSc
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/marco-lopez-prieto-320810384/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:marco.lopez@student.ie.edu)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/MarcoLopezP10)
 
-## Now
+</div>
 
-Project 01 of my 48-week build log, a tool-calling CLI assistant, is shipped. Next: project 02, a RAG app over PDFs, from late December 2026.
+## About
+
+Looking for AI Engineer roles from September 2027. Building LLM applications with tool calling, tests and CI; next up: RAG and agents. Based in Madrid.
+
+- **Education:** B.Sc. Computer Engineering, CUNEF University (graduated June 2026; Honors in Parallel Programming, top 10%) · MSc Business Analytics & Data Science, IE University (2026–2027)
+- **Languages:** Spanish (native) · English (C2 Cambridge) · French (DELF B1)
+- **Basketball team captain** for 5+ years
 
 ## Featured projects
 
-[applied-ai-engineering](https://github.com/MarcoLopezP10/applied-ai-engineering) is my public, week-by-week build log toward AI Engineer, where every week ships tested code through a pull request. Project 01 is a CLI assistant that decides when to call tools, reads files inside a sandbox, streams its answers and remembers the conversation. It uses Python, Gemini through the OpenAI SDK, Typer, pytest and GitHub Actions, and the tests replace the model with a fake one, so they run offline.
+### [Applied AI Engineering](https://github.com/MarcoLopezP10/applied-ai-engineering)
 
-[Lessons learned](https://github.com/MarcoLopezP10/applied-ai-engineering/tree/main/projects/01-cli-ai-assistant#lessons-learned) covers what broke against the live Gemini API: a `thought_signature` that has to go back with every tool call, parallel tool calls merged while streaming, a date the model misread, and streams that end early. It also shows how a file the tool read steered the model, a small case of indirect prompt injection.
+A public, week-by-week build log toward AI Engineer. Each week ships tested code through a pull request checked by CI.
 
-In the demo it answers a normal question, summarizes a file through `read_file` and refuses to read `../../.env`.
+<a href="https://github.com/MarcoLopezP10/applied-ai-engineering">
+  <img src="https://raw.githubusercontent.com/MarcoLopezP10/applied-ai-engineering/main/docs/demo.gif" alt="CLI AI Assistant: a normal question, a summary of README.md through the read_file tool, and a blocked attempt to read ../../.env" width="640">
+</a>
 
-<img src="https://raw.githubusercontent.com/MarcoLopezP10/applied-ai-engineering/main/docs/demo.gif" alt="Terminal session with the CLI assistant: it answers what tool calling is, summarizes README.md after calling read_file, and refuses to read ../../.env because it is outside the current directory" width="640">
+- **CLI AI Assistant:** tool calling with a sandboxed file reader, streaming, persistent history and model fallback. Python, Gemini (via OpenAI-compatible API), Typer, pytest, GitHub Actions.
+- **Found against the real Gemini API:** a `thought_signature` that must be sent back with every tool call (otherwise 400), `index=None` merging parallel tool calls in streaming, a date the model misread, and streams that end early. Each one is fixed and has a regression test.
+- **Planned:** a RAG app over PDFs (DocuChat), a model in production with MLflow, and a support agent.
 
-[Swarm Engine](https://github.com/MarcoLopezP10/swarm-engine) is a Particle Swarm Optimization framework I wrote from scratch in Python and compared against `pyswarm`. It benchmarks 4 parallelism strategies (sequential, threading, multiprocessing, asyncio) on Sphere, Ackley, Rosenbrock, Rastrigin and an economic dispatch case. Asyncio gave up to a 13.9x speedup on latency-bound objectives, while threading was slower than sequential because of the GIL. The project earned a Matrícula de Honor in Parallel Programming.
+### [Swarm Engine](https://github.com/MarcoLopezP10/swarm-engine)
 
-[Aviso Vital](https://github.com/MarcoLopezP10/aviso-vital), my final degree project, is a medication reminder web app for elderly patients, with a monitoring dashboard for family and caregivers. I built it with Flutter, Supabase and Vercel and tested it with 5+ participants. There is a [live demo](https://aviso-vital.vercel.app).
+*Parallel Programming · Python · Honors (Matrícula de Honor)*
 
-Also: [SportMeet](https://github.com/MarcoLopezP10/SportMeet) (sports event booking, Node.js and Docker) · [FitAI](https://github.com/MarcoLopezP10/FitAI) (fitness tracker, Python, Streamlit and Supabase)
+A Particle Swarm Optimization framework built from scratch and compared against `pyswarm` as a baseline. It implements and benchmarks 4 parallelism strategies (sequential, threading, multiprocessing, asyncio) behind 3 abstract interfaces, so strategies can be swapped transparently. Benchmarked on Sphere, Ackley, Rosenbrock and Rastrigin, plus a real-world economic dispatch (EDL) case.
 
-## Stack
+### [Aviso Vital](https://github.com/MarcoLopezP10/aviso-vital)
 
-Python with Pydantic, Typer, Rich, pytest, NumPy and Matplotlib. The Gemini API through the OpenAI SDK, with tool calling and streaming. Git, GitHub Actions, uv and Supabase.
+*Final degree project · Dart/Flutter · Supabase · Vercel* · **[Live demo](https://aviso-vital.vercel.app)**
 
-## Background
+A medication reminder web app for elderly patients: medications, appointments, contacts and a remote monitoring dashboard for family and caregivers. Accessibility-first UI (large touch targets, scalable text, high contrast), usability-tested with 5+ participants.
 
-- B.Sc. Computer Engineering, CUNEF University (June 2026): Honors in Parallel Programming, top 10%
-- MSc Business Analytics & Data Science, IE University (2026-2027)
-- Spanish (native) · English (C2, Cambridge) · French (B1, DELF)
-- Basketball team captain for 5+ years
+**Other projects:** [SportMeet](https://github.com/MarcoLopezP10/SportMeet) (sports event booking, Node.js and Docker) · [FitAI](https://github.com/MarcoLopezP10/FitAI) (fitness tracker, Python, Streamlit and Supabase)
 
-<details>
-<summary>Certifications</summary>
+## Tech stack
 
-- Getting Started with Generative AI (IBM)
-- AWS Academy Graduate: Cloud Foundations (Amazon Web Services)
-- Cloud Computing Fundamentals (IBM)
-- Enterprise Design Thinking Practitioner (IBM)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?logo=googlegemini&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-412991)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-</details>
+## Certifications
+
+| Certificate | Issuer |
+|---|---|
+| Getting Started with Generative AI | IBM |
+| AWS Academy Graduate: Cloud Foundations | Amazon Web Services |
+| Cloud Computing Fundamentals | IBM |
+| Enterprise Design Thinking Practitioner | IBM |
